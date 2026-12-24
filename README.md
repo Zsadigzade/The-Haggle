@@ -58,7 +58,10 @@ cd The-Haggle
 npm start
 ```
 
-Open http://localhost:5173, pick a mode and press **Run request**.
+Open http://localhost:5173, pick Normal, Con or Refund and press **Run request**.
+
+Recovery needs a real crash, so it starts from a terminal. Stop the app first, then run
+`cd backend && uv run python scripts/up.py --crash`, and in a second terminal, also in `backend`, `uv run python scripts/act.py honest`.
 
 Tests: `cd backend && uv run pytest`
 
