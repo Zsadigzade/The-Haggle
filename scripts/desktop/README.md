@@ -59,7 +59,7 @@ there is no OpenAI API-key requirement.
 
 The launcher's **Live four-act rehearsal** retains its cached-data/scripted-seller baseline.
 For the newly enabled two-agent/live-data profile, run the explicit
-[live rehearsal command](../../README.md#repeat-the-final-rehearsal-r02r05) from a terminal.
+[live rehearsal command](../../HANDOFF.md#repeat-the-final-rehearsal-r02r05) from a terminal.
 The EXE reads the checkout's scripts and dependencies, so the updated rehearsal and Vite
 dependency do not require rebuilding the executable. Restart an existing demo after its
 deals finish to load changed `.env` modes and dependencies.
