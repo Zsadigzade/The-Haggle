@@ -24,7 +24,7 @@ So the agent may agree to anything, but only the [wallet guard](backend/app/buye
 - **Money back for bad work.** Payment waits in escrow until a rule-based check accepts the delivery. If it fails, Max gets a refund.
 
 ```mermaid
-flowchart LR
+flowchart TB
     Max["Max, buyer agent"] <-->|haggle over HTTP| Viktor["Viktor, seller agent"]
     Max -->|agreed price| Guard{"Wallet guard<br/>plain Python"}
     Guard -->|over a limit| Blocked["Blocked"]
